@@ -12,3 +12,16 @@ SUA MISSÃO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+# Lista de itens com duplicatas
+itens = ["Mouse", "Teclado", "Mouse", "Monitor", "Teclado", "CPU"]
+itens_unicos = set(itens)
+print("Itens únicos:", itens_unicos)
+inventario = {
+    "Mouse": 10,
+    "Teclado": 5,
+    "Monitor": 3,
+    "CPU": 2
+}
+print("Quantidade de Mouse:", inventario.get("Mouse", 0))
+print("Quantidade de Impressora:", inventario.get("Impressora", 0))

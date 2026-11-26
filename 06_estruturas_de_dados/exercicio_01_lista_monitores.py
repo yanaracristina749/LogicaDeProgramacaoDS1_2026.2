@@ -10,3 +10,9 @@ ENUNCIADO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+monitor = ["Ryan Mesquita Damasceno"]
+monitor.append("Samela Vitoria")
+monitor.append("Yanara Cristina")
+monitor[0] = "Sophia Souza"
+print(monitor)
